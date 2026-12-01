@@ -1,0 +1,2064 @@
+{
+ "products": [
+  {
+   "slug": "kostium-by-gizia-sorochka-briuky",
+   "dept": "women",
+   "cat": "sets",
+   "brand": "BY GIZIA",
+   "name": "Костюм: сорочка та брюки",
+   "price": 5950,
+   "old": 11900,
+   "parts": [],
+   "sizes": [
+    "36",
+    "38",
+    "40",
+    "42"
+   ],
+   "lead": "Сорочка вільного крою з відкладним коміром і прямі брюки з високою посадкою — костюм BY GIZIA, який однаково впевнено виглядає в офісі та на вечері. Ліквідація колекції: −50%.",
+   "details": [
+    "Сорочка + брюки",
+    "Пісочний: 36, 38, 40, 42",
+    "Чорний: 38, 40, 42",
+    "Ліквідація −50%"
+   ],
+   "colors": [
+    {
+     "name": "Пісочний",
+     "hex": "#cdb795",
+     "photos": [
+      "DgS947XtNPG_0",
+      "DdQjBcmtrHK_0"
+     ]
+    },
+    {
+     "name": "Чорний",
+     "hex": "#151515",
+     "photos": [
+      "DgS7y8eNLiH_0",
+      "DdQg-LZNJMP_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DgS947XtNPG_0",
+    "DdQjBcmtrHK_0",
+    "DgS7y8eNLiH_0",
+    "DdQg-LZNJMP_0"
+   ],
+   "source": "DgS947XtNPG",
+   "date": "2026-11-28",
+   "isNew": true
+  },
+  {
+   "slug": "zhaket-palto-blakytnyi",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Жакет-пальто двобортне",
+   "price": 3400,
+   "old": 6800,
+   "parts": [],
+   "sizes": [
+    "36",
+    "42"
+   ],
+   "lead": "Подовжений двобортний жакет-пальто чистого блакитного відтінку: широкі лацкани, клапани кишень, мʼякий обʼєм у плечах. Носіть як пальто на осінь або як жакет до брюк і водолазки.",
+   "details": [
+    "Двобортна застібка",
+    "Подовжений силует",
+    "Ціна зі знижкою −50%"
+   ],
+   "colors": [
+    {
+     "name": "Блакитний",
+     "hex": "#9db2c6",
+     "photos": [
+      "DeWY6B5DQKM_0",
+      "DeWY6B5DQKM_1",
+      "DeWY6B5DQKM_7",
+      "DeWY6B5DQKM_3",
+      "DeB5Ak0jZVD_7",
+      "DeWY6B5DQKM_5"
+     ]
+    }
+   ],
+   "photos": [
+    "DeWY6B5DQKM_0",
+    "DeWY6B5DQKM_1",
+    "DeWY6B5DQKM_7",
+    "DeWY6B5DQKM_3",
+    "DeB5Ak0jZVD_7",
+    "DeWY6B5DQKM_5"
+   ],
+   "source": "Df-oJkpNq-1",
+   "date": "2026-11-20",
+   "isNew": true
+  },
+  {
+   "slug": "bodi-oksamytove",
+   "dept": "women",
+   "cat": "tops",
+   "brand": null,
+   "name": "Оксамитове боді з високим горлом",
+   "price": 1480,
+   "old": 2960,
+   "parts": [],
+   "sizes": [
+    "36",
+    "38",
+    "40",
+    "42"
+   ],
+   "lead": "Чорне боді з оксамиту з високим горлом і довгими рукавами — гладка лінія під брюки з високою посадкою, спідницю чи жакет.",
+   "details": [
+    "Оксамит",
+    "Високе горло, довгі рукави",
+    "Розміри маломірять — радимо брати на розмір більше"
+   ],
+   "colors": [
+    {
+     "name": "Чорний",
+     "hex": "#151515",
+     "photos": [
+      "DeB0JKeDTN2_0",
+      "DeB0JKeDTN2_1",
+      "DeB0JKeDTN2_2",
+      "DeB0JKeDTN2_3"
+     ]
+    }
+   ],
+   "photos": [
+    "DeB0JKeDTN2_0",
+    "DeB0JKeDTN2_1",
+    "DeB0JKeDTN2_2",
+    "DeB0JKeDTN2_3"
+   ],
+   "source": "Df-oJkpNq-1",
+   "date": "2026-11-20",
+   "isNew": true
+  },
+  {
+   "slug": "mala-chorna-suknia",
+   "dept": "women",
+   "cat": "dresses",
+   "brand": null,
+   "name": "Маленька чорна сукня вільного крою",
+   "price": 1000,
+   "old": 4300,
+   "parts": [],
+   "sizes": [
+    "38",
+    "40",
+    "42",
+    "44"
+   ],
+   "lead": "Невагома маленька чорна сукня вільного крою: високий виріз, бічні розрізи та довгі стрічки-завʼязки, які можна носити поясом або вільно. Обвал ціни — 1 000 ₴ замість 4 300 ₴.",
+   "details": [
+    "Вільний крій, довжина вище коліна",
+    "Бічні розрізи",
+    "Стрічки-завʼязки",
+    "Є великі розміри"
+   ],
+   "colors": [
+    {
+     "name": "Чорний",
+     "hex": "#151515",
+     "photos": [
+      "Df74g3MD3mW_5",
+      "Df74g3MD3mW_2",
+      "Df74g3MD3mW_3",
+      "Df74g3MD3mW_0",
+      "Df74g3MD3mW_4",
+      "Df74g3MD3mW_1"
+     ]
+    }
+   ],
+   "photos": [
+    "Df74g3MD3mW_5",
+    "Df74g3MD3mW_2",
+    "Df74g3MD3mW_3",
+    "Df74g3MD3mW_0",
+    "Df74g3MD3mW_4",
+    "Df74g3MD3mW_1"
+   ],
+   "source": "Df74g3MD3mW",
+   "date": "2026-11-19",
+   "isNew": true
+  },
+  {
+   "slug": "suknia-midi-sira",
+   "dept": "women",
+   "cat": "dresses",
+   "brand": null,
+   "name": "Сукня міді з коротким рукавом",
+   "price": 2725,
+   "old": 5450,
+   "parts": [],
+   "sizes": [
+    "36",
+    "38"
+   ],
+   "lead": "Сіра сукня міді з коротким рукавом, тонким поясом і пишною спідницею-кльош. Стримана, жіночна і зручна на кожен день.",
+   "details": [
+    "Довжина міді",
+    "Спідниця-кльош",
+    "Тонкий пояс у комплекті",
+    "Розмір 36 (підійде на 38)"
+   ],
+   "colors": [
+    {
+     "name": "Сірий меланж",
+     "hex": "#8e9093",
+     "photos": [
+      "DeB1fSrDXbm_0",
+      "DeB1fSrDXbm_4",
+      "DeB1fSrDXbm_5",
+      "DeB1fSrDXbm_1",
+      "DeB1fSrDXbm_2",
+      "DeB1fSrDXbm_7"
+     ]
+    }
+   ],
+   "photos": [
+    "DeB1fSrDXbm_0",
+    "DeB1fSrDXbm_4",
+    "DeB1fSrDXbm_5",
+    "DeB1fSrDXbm_1",
+    "DeB1fSrDXbm_2",
+    "DeB1fSrDXbm_7"
+   ],
+   "source": "DeB1fSrDXbm",
+   "date": "2026-10-05",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-kardygan-spidnytsia-merino",
+   "dept": "women",
+   "cat": "sets",
+   "brand": null,
+   "name": "Костюм з лімітованої колекції: кардиган і спідниця",
+   "price": null,
+   "old": null,
+   "parts": [
+    {
+     "name": "Кардиган",
+     "price": 5650,
+     "old": null,
+     "sizes": [
+      "M",
+      "L"
+     ]
+    },
+    {
+     "name": "Спідниця максі",
+     "price": 7550,
+     "old": null,
+     "sizes": [
+      "M",
+      "L"
+     ]
+    }
+   ],
+   "sizes": [
+    "M",
+    "L"
+   ],
+   "lead": "Унікальний трикотажний костюм із лімітованої колекції: укорочений кардиган на ґудзиках і спідниця максі з контрастним кантом у кольорі какао та бордо. Вовна мериноса екстрафайн із кашеміром.",
+   "details": [
+    "90% вовна мериноса extrafine, 10% кашемір",
+    "Кардиган і спідницю можна взяти окремо",
+    "Лімітована колекція"
+   ],
+   "colors": [
+    {
+     "name": "Молочний",
+     "hex": "#e9dfcf",
+     "photos": [
+      "DeCCGkgDaIh_0",
+      "DeCCGkgDaIh_1",
+      "DeCCGkgDaIh_6",
+      "DeCCGkgDaIh_7",
+      "DeCCGkgDaIh_2",
+      "DeCCGkgDaIh_3"
+     ]
+    }
+   ],
+   "photos": [
+    "DeCCGkgDaIh_0",
+    "DeCCGkgDaIh_1",
+    "DeCCGkgDaIh_6",
+    "DeCCGkgDaIh_7",
+    "DeCCGkgDaIh_2",
+    "DeCCGkgDaIh_3"
+   ],
+   "source": "DeCCGkgDaIh",
+   "date": "2026-10-05",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-svetr-na-blyskavtsi-kashemir",
+   "dept": "women",
+   "cat": "sets",
+   "brand": null,
+   "name": "Костюм з кашеміром: светр на блискавці та брюки",
+   "price": 7300,
+   "old": null,
+   "parts": [],
+   "sizes": [
+    "M",
+    "L"
+   ],
+   "lead": "Мʼякий трикотажний костюм кремового відтінку: подовжений светр з коміром на блискавці та брюки на резинці. Кашемір і вовна мериноса в складі — тепло без ваги.",
+   "details": [
+    "Склад: кашемір 10%, вовна мериноса 25%, віскоза, поліамід, акрил",
+    "Светр із розрізами по боках",
+    "Брюки на резинці"
+   ],
+   "colors": [
+    {
+     "name": "Кремовий",
+     "hex": "#dccfc0",
+     "photos": [
+      "DeCA3HaDdp5_1",
+      "DeCA3HaDdp5_2",
+      "DeCA3HaDdp5_4",
+      "DeCA3HaDdp5_6",
+      "DeCA3HaDdp5_0",
+      "DeCA3HaDdp5_3"
+     ]
+    }
+   ],
+   "photos": [
+    "DeCA3HaDdp5_1",
+    "DeCA3HaDdp5_2",
+    "DeCA3HaDdp5_4",
+    "DeCA3HaDdp5_6",
+    "DeCA3HaDdp5_0",
+    "DeCA3HaDdp5_3"
+   ],
+   "source": "DeCA3HaDdp5",
+   "date": "2026-10-05",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-dzhemper-shyroki-briuky",
+   "dept": "women",
+   "cat": "sets",
+   "brand": null,
+   "name": "Трикотажний костюм: джемпер і широкі брюки",
+   "price": 8400,
+   "old": null,
+   "parts": [],
+   "sizes": [
+    "S",
+    "L"
+   ],
+   "lead": "Бежевий костюм з кашеміром і вовною мериноса: вільний джемпер з круглим вирізом і широкі брюки зі стрілкою-швом. Тон-в-тон — найпростіший спосіб виглядати дорого.",
+   "details": [
+    "10% кашемір, 35% вовна мериноса, 15% віскоза, 40% акрил",
+    "Брюки на резинці",
+    "Розміри S і L"
+   ],
+   "colors": [
+    {
+     "name": "Бежевий",
+     "hex": "#d8c8b2",
+     "photos": [
+      "DeCAX-sDUbo_0",
+      "DeCAX-sDUbo_2",
+      "DeCAX-sDUbo_4",
+      "DeCAX-sDUbo_6",
+      "DeCAX-sDUbo_1",
+      "DeCAX-sDUbo_5"
+     ]
+    }
+   ],
+   "photos": [
+    "DeCAX-sDUbo_0",
+    "DeCAX-sDUbo_2",
+    "DeCAX-sDUbo_4",
+    "DeCAX-sDUbo_6",
+    "DeCAX-sDUbo_1",
+    "DeCAX-sDUbo_5"
+   ],
+   "source": "DeCAX-sDUbo",
+   "date": "2026-10-05",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-bavovnianyi-svetr-shtany",
+   "dept": "women",
+   "cat": "sets",
+   "brand": null,
+   "name": "Бавовняний костюм: светр і штани",
+   "price": null,
+   "old": null,
+   "parts": [
+    {
+     "name": "Светр",
+     "price": 2650,
+     "old": 3780,
+     "sizes": [
+      "S",
+      "M",
+      "L"
+     ]
+    },
+    {
+     "name": "Штани",
+     "price": 2485,
+     "old": 3550,
+     "sizes": [
+      "S",
+      "M"
+     ]
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": "Светр вільного крою з декоративним швом і нашивкою на спинці та прямі штани — костюм з органічної бавовни, у якому легко прожити весь день. Знижка −30%.",
+   "details": [
+    "50% органічна чесана бавовна, 36% віскоза, 14% поліестер",
+    "Светр: S, M, L",
+    "Штани: S, M",
+    "Светр і штани можна взяти окремо"
+   ],
+   "colors": [
+    {
+     "name": "Сірий меланж",
+     "hex": "#b3b5b7",
+     "photos": [
+      "DffOzLIjdJS_1",
+      "DffOzLIjdJS_0",
+      "DeCCvEpDSfb_2",
+      "DffPkPijbcO_0",
+      "DffOzLIjdJS_4",
+      "DeCCvEpDSfb_3"
+     ]
+    },
+    {
+     "name": "Чорний",
+     "hex": "#151515",
+     "photos": [
+      "DffPFl3jQah_0",
+      "DffPFl3jQah_2",
+      "DffPFl3jQah_1"
+     ]
+    }
+   ],
+   "photos": [
+    "DffOzLIjdJS_1",
+    "DffOzLIjdJS_0",
+    "DeCCvEpDSfb_2",
+    "DffPkPijbcO_0",
+    "DffOzLIjdJS_4",
+    "DeCCvEpDSfb_3",
+    "DffPFl3jQah_0",
+    "DffPFl3jQah_2",
+    "DffPFl3jQah_1"
+   ],
+   "source": "DffOzLIjdJS",
+   "date": "2026-11-08",
+   "isNew": true
+  },
+  {
+   "slug": "azhurna-kofta-serianno",
+   "dept": "women",
+   "cat": "knit",
+   "brand": "Serianno",
+   "name": "Ажурна кофтинка з коміром",
+   "price": 2225,
+   "old": 4450,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": "Ажурна кофтинка Serianno з відкладним коміром і ґудзиками — 100% вовна мериноса, яка не колеться. Мʼякий вільний силует до брюк і джинсів.",
+   "details": [
+    "100% вовна мериноса",
+    "Ажурне вʼязання",
+    "Відкладний комір на ґудзиках"
+   ],
+   "colors": [
+    {
+     "name": "Перлинно-бежевий",
+     "hex": "#d9cfc6",
+     "photos": [
+      "DeB0ytkjQPB_2",
+      "DeB0ytkjQPB_3",
+      "DeB0ytkjQPB_0",
+      "DeB0ytkjQPB_4",
+      "DeB0ytkjQPB_5",
+      "DeWZk8ujVTj_4"
+     ]
+    }
+   ],
+   "photos": [
+    "DeB0ytkjQPB_2",
+    "DeB0ytkjQPB_3",
+    "DeB0ytkjQPB_0",
+    "DeB0ytkjQPB_4",
+    "DeB0ytkjQPB_5",
+    "DeWZk8ujVTj_4"
+   ],
+   "source": "DeB0ytkjQPB",
+   "date": "2026-10-20",
+   "isNew": false
+  },
+  {
+   "slug": "utepleni-briuky",
+   "dept": "women",
+   "cat": "bottoms",
+   "brand": null,
+   "name": "Утеплені брюки на резинці",
+   "price": 2555,
+   "old": 3650,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "XL",
+    "XXL"
+   ],
+   "lead": "Теплі брюки прямого крою з посадкою на резинці та стрілками — комфорт трикотажу і вигляд класичних брюк. Те, що потрібно на холодний сезон.",
+   "details": [
+    "Утеплені",
+    "Пояс на резинці",
+    "Знижка −30%"
+   ],
+   "colors": [
+    {
+     "name": "Капучино",
+     "hex": "#8c7a6b",
+     "photos": [
+      "DeWZk8ujVTj_1",
+      "DeWZk8ujVTj_3",
+      "DeWZk8ujVTj_0",
+      "DeWZk8ujVTj_2"
+     ]
+    },
+    {
+     "name": "Графіт",
+     "hex": "#4a4b4d",
+     "photos": [
+      "DelOtyDCHz0_2",
+      "DelOtyDCHz0_3",
+      "DelOtyDCHz0_4",
+      "DelOtyDCHz0_5"
+     ]
+    }
+   ],
+   "photos": [
+    "DeWZk8ujVTj_1",
+    "DeWZk8ujVTj_3",
+    "DeWZk8ujVTj_0",
+    "DeWZk8ujVTj_2",
+    "DelOtyDCHz0_2",
+    "DelOtyDCHz0_3",
+    "DelOtyDCHz0_4",
+    "DelOtyDCHz0_5"
+   ],
+   "source": "DelOtyDCHz0",
+   "date": "2026-10-20",
+   "isNew": false
+  },
+  {
+   "slug": "vodolazka-bazova",
+   "dept": "women",
+   "cat": "tops",
+   "brand": null,
+   "name": "Тонка водолазка",
+   "price": 1125,
+   "old": 2250,
+   "parts": [],
+   "sizes": [
+    "S–M",
+    "M–L"
+   ],
+   "lead": "Базова тонка водолазка з високим коміром — під жакет, пальто чи як самостійний верх до широких джинсів.",
+   "details": [
+    "Високий комір",
+    "Облягаючий силует",
+    "Розміри S–M та M–L"
+   ],
+   "colors": [
+    {
+     "name": "Сірий",
+     "hex": "#b9babc",
+     "photos": [
+      "DeB_XorjbCX_8",
+      "DeB_XorjbCX_10",
+      "DeB_XorjbCX_9"
+     ]
+    },
+    {
+     "name": "Темно-синій",
+     "hex": "#1d2433",
+     "photos": [
+      "DeB_XorjbCX_3",
+      "DeB_XorjbCX_2",
+      "DeB_XorjbCX_1"
+     ]
+    }
+   ],
+   "photos": [
+    "DeB_XorjbCX_8",
+    "DeB_XorjbCX_10",
+    "DeB_XorjbCX_9",
+    "DeB_XorjbCX_3",
+    "DeB_XorjbCX_2",
+    "DeB_XorjbCX_1"
+   ],
+   "source": "DeWYayxjaCG",
+   "date": "2026-10-11",
+   "isNew": false
+  },
+  {
+   "slug": "dzhynsy-wide-leg",
+   "dept": "women",
+   "cat": "bottoms",
+   "brand": null,
+   "name": "Джинси wide leg",
+   "price": 2065,
+   "old": 2950,
+   "parts": [],
+   "sizes": [
+    "25",
+    "28",
+    "29"
+   ],
+   "lead": "Широкі джинси з високою посадкою в глибокому індиго — подовжують ноги і складають основу для водолазок, светрів і пальт.",
+   "details": [
+    "Висока посадка",
+    "Широкі від стегна",
+    "Розміри повномірні"
+   ],
+   "colors": [
+    {
+     "name": "Темний індиго",
+     "hex": "#232b3d",
+     "photos": [
+      "De6c8nOjU4I_1",
+      "De6c8nOjU4I_4",
+      "De6c8nOjU4I_5",
+      "De6c8nOjU4I_3",
+      "De6c8nOjU4I_6",
+      "De6c8nOjU4I_7"
+     ]
+    }
+   ],
+   "photos": [
+    "De6c8nOjU4I_1",
+    "De6c8nOjU4I_4",
+    "De6c8nOjU4I_5",
+    "De6c8nOjU4I_3",
+    "De6c8nOjU4I_6",
+    "De6c8nOjU4I_7"
+   ],
+   "source": "De6c8nOjU4I",
+   "date": "2026-10-25",
+   "isNew": false
+  },
+  {
+   "slug": "dzhynsy-loose-fit",
+   "dept": "women",
+   "cat": "bottoms",
+   "brand": null,
+   "name": "Джинси loose fit",
+   "price": 2065,
+   "old": 2950,
+   "parts": [],
+   "sizes": [
+    "25"
+   ],
+   "lead": "Вільні джинси графітового відтінку з легким ефектом вареного деніму. Розслаблена посадка, яку хочеться носити щодня.",
+   "details": [
+    "Вільний крій",
+    "Висока посадка",
+    "Знижка −30%"
+   ],
+   "colors": [
+    {
+     "name": "Графітовий",
+     "hex": "#45403c",
+     "photos": [
+      "De_JOlPDfDQ_1",
+      "De_JOlPDfDQ_3",
+      "De_JOlPDfDQ_6",
+      "De_JOlPDfDQ_2",
+      "De_JOlPDfDQ_5"
+     ]
+    }
+   ],
+   "photos": [
+    "De_JOlPDfDQ_1",
+    "De_JOlPDfDQ_3",
+    "De_JOlPDfDQ_6",
+    "De_JOlPDfDQ_2",
+    "De_JOlPDfDQ_5"
+   ],
+   "source": "De_JOlPDfDQ",
+   "date": "2026-10-27",
+   "isNew": false
+  },
+  {
+   "slug": "longsliv-na-gudzykakh",
+   "dept": "women",
+   "cat": "tops",
+   "brand": null,
+   "name": "Лонгслів на ґудзиках",
+   "price": 3600,
+   "old": null,
+   "parts": [],
+   "sizes": [
+    "M",
+    "L"
+   ],
+   "lead": "Приталений лонгслів у рубчик з планкою на ґудзиках — мʼяка база для джинсів loose fit і брюк.",
+   "details": [
+    "Трикотаж у рубчик",
+    "Планка на ґудзиках"
+   ],
+   "colors": [
+    {
+     "name": "Сіро-бежевий",
+     "hex": "#b7aca3",
+     "photos": [
+      "De6bjhutcrH_0"
+     ]
+    }
+   ],
+   "photos": [
+    "De6bjhutcrH_0"
+   ],
+   "source": "De6bjhutcrH",
+   "date": "2026-10-25",
+   "isNew": false
+  },
+  {
+   "slug": "kurtka-kosukha-ukorochena",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Укорочена куртка-косуха",
+   "price": 3675,
+   "old": 5250,
+   "parts": [],
+   "sizes": [
+    "M",
+    "L"
+   ],
+   "lead": "Невагома осіння куртка-косуха з косою блискавкою, кнопками на манжетах і злегка обʼємним силуетом. Найкраще — з прямими джинсами і светром у тон.",
+   "details": [
+    "Коса блискавка",
+    "Кнопки на манжетах",
+    "Шоколад: M, L",
+    "Молочний: L",
+    "Знижка −30%"
+   ],
+   "colors": [
+    {
+     "name": "Шоколад",
+     "hex": "#3f2a22",
+     "photos": [
+      "Dee6w-yDQhm_0",
+      "Dee6w-yDQhm_3",
+      "Dee6w-yDQhm_5",
+      "Dee6w-yDQhm_1",
+      "Dee6w-yDQhm_6",
+      "DfIkIhMDYn9_8"
+     ]
+    },
+    {
+     "name": "Молочний",
+     "hex": "#e6e0d6",
+     "photos": [
+      "DeB4BRijQwG_1",
+      "DeB4BRijQwG_2",
+      "DeB4BRijQwG_6",
+      "DeB4BRijQwG_3",
+      "DeB4BRijQwG_0"
+     ]
+    }
+   ],
+   "photos": [
+    "Dee6w-yDQhm_0",
+    "Dee6w-yDQhm_3",
+    "Dee6w-yDQhm_5",
+    "Dee6w-yDQhm_1",
+    "Dee6w-yDQhm_6",
+    "DfIkIhMDYn9_8",
+    "DeB4BRijQwG_1",
+    "DeB4BRijQwG_2",
+    "DeB4BRijQwG_6",
+    "DeB4BRijQwG_3",
+    "DeB4BRijQwG_0"
+   ],
+   "source": "Dee6w-yDQhm",
+   "date": "2026-10-30",
+   "isNew": false
+  },
+  {
+   "slug": "kurtka-ekoshkira-uteplena",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Куртка з екошкіри на утепленні",
+   "price": 5750,
+   "old": null,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M"
+   ],
+   "lead": "Шоколадна куртка з екошкіри зі стійкою, вільним кроєм і утепленням. Всередині — підклад у клітинку і подвійний комір з трикотажною вставкою.",
+   "details": [
+    "Екошкіра",
+    "Утеплена",
+    "Підклад у клітинку",
+    "S (підійде на M)"
+   ],
+   "colors": [
+    {
+     "name": "Шоколад",
+     "hex": "#33221c",
+     "photos": [
+      "DeB4kO0jScz_0",
+      "DdJ8MkdjaUy_3",
+      "DeB4kO0jScz_3",
+      "DdJ8MkdjaUy_1",
+      "DeB4kO0jScz_6",
+      "DeB4kO0jScz_5"
+     ]
+    }
+   ],
+   "photos": [
+    "DeB4kO0jScz_0",
+    "DdJ8MkdjaUy_3",
+    "DeB4kO0jScz_3",
+    "DdJ8MkdjaUy_1",
+    "DeB4kO0jScz_6",
+    "DeB4kO0jScz_5"
+   ],
+   "source": "DeB4kO0jScz",
+   "date": "2026-10-05",
+   "isNew": false
+  },
+  {
+   "slug": "kurtka-steobana-bezheva",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Стьобана куртка на утепленні",
+   "price": 3675,
+   "old": 5250,
+   "parts": [],
+   "sizes": [
+    "42",
+    "48"
+   ],
+   "lead": "Укорочена стьобана куртка пісочного кольору з коміром-стійкою та молочною підкладкою. Тепла, легка і дуже світла — для осені та мʼякої зими.",
+   "details": [
+    "Утеплена",
+    "Комір-стійка",
+    "Знижка −30%"
+   ],
+   "colors": [
+    {
+     "name": "Бежевий",
+     "hex": "#cfc5b6",
+     "photos": [
+      "DeCEVZeDRzp_0",
+      "DeCEVZeDRzp_1",
+      "DeCEVZeDRzp_3",
+      "DeCEVZeDRzp_2",
+      "DeCEVZeDRzp_6",
+      "DeCEVZeDRzp_5"
+     ]
+    }
+   ],
+   "photos": [
+    "DeCEVZeDRzp_0",
+    "DeCEVZeDRzp_1",
+    "DeCEVZeDRzp_3",
+    "DeCEVZeDRzp_2",
+    "DeCEVZeDRzp_6",
+    "DeCEVZeDRzp_5"
+   ],
+   "source": "DfDIITgtfQ_",
+   "date": "2026-10-28",
+   "isNew": false
+  },
+  {
+   "slug": "kurtka-z-kapiushonom-bordo",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Тонка куртка з капюшоном",
+   "price": 2725,
+   "old": 5450,
+   "parts": [],
+   "sizes": [
+    "46 (M)",
+    "48 (L)"
+   ],
+   "lead": "Легка осіння куртка кольору бордо з капюшоном і дрібним перфорованим візерунком. Затягується кулісою по низу.",
+   "details": [
+    "Капюшон",
+    "Куліса по низу",
+    "Ціна зі знижкою −50%"
+   ],
+   "colors": [
+    {
+     "name": "Бордо",
+     "hex": "#4b1f24",
+     "photos": [
+      "DeByywojeOA_0",
+      "DeByywojeOA_1",
+      "DeByywojeOA_3",
+      "DeByywojeOA_2",
+      "DeByywojeOA_7",
+      "DdJ18m2DRjh_4"
+     ]
+    }
+   ],
+   "photos": [
+    "DeByywojeOA_0",
+    "DeByywojeOA_1",
+    "DeByywojeOA_3",
+    "DeByywojeOA_2",
+    "DeByywojeOA_7",
+    "DdJ18m2DRjh_4"
+   ],
+   "source": "DeEkN-dNehJ",
+   "date": "2026-10-04",
+   "isNew": false
+  },
+  {
+   "slug": "palto-vovniane-vilnoho-kroiu",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Вовняне пальто вільного крою",
+   "price": 3950,
+   "old": 7900,
+   "parts": [],
+   "sizes": [
+    "38",
+    "44"
+   ],
+   "lead": "Укорочене пальто вільного крою з вовни та кашеміру: накладні кишені, кокетка-пелерина на спинці та шарф-капюшон, який можна накинути на голову.",
+   "details": [
+    "70% вовна, 20% поліамід, 10% кашемір",
+    "Шарф-капюшон",
+    "Знижка −50%"
+   ],
+   "colors": [
+    {
+     "name": "Шавлієвий",
+     "hex": "#9a9a8e",
+     "photos": [
+      "DeBzS0xDRq5_0",
+      "DeBzS0xDRq5_5",
+      "DeBzS0xDRq5_6",
+      "DeBzS0xDRq5_1",
+      "DeBzS0xDRq5_4",
+      "Dc5tTVeDQWS_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DeBzS0xDRq5_0",
+    "DeBzS0xDRq5_5",
+    "DeBzS0xDRq5_6",
+    "DeBzS0xDRq5_1",
+    "DeBzS0xDRq5_4",
+    "Dc5tTVeDQWS_0"
+   ],
+   "source": "DeEoEijtO2w",
+   "date": "2026-10-04",
+   "isNew": false
+  },
+  {
+   "slug": "palto-dovge-kemel",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Довге вовняне пальто",
+   "price": 12950,
+   "old": 18500,
+   "parts": [],
+   "sizes": [
+    "38 (40)"
+   ],
+   "lead": "Класичне двобортне пальто кольору кемел у довжину максі. Вовна, точна посадка в плечах і чиста лінія — річ, яка служить роками.",
+   "details": [
+    "Вовна",
+    "Двобортне",
+    "Довжина максі",
+    "Розмір 38 (підійде на 40)",
+    "Знижка −30%"
+   ],
+   "colors": [
+    {
+     "name": "Кемел",
+     "hex": "#a47648",
+     "photos": [
+      "DelSULCDQTd_0",
+      "DelSULCDQTd_1",
+      "DelSULCDQTd_4",
+      "DelSULCDQTd_6",
+      "DelSULCDQTd_3",
+      "DelSULCDQTd_5"
+     ]
+    }
+   ],
+   "photos": [
+    "DelSULCDQTd_0",
+    "DelSULCDQTd_1",
+    "DelSULCDQTd_4",
+    "DelSULCDQTd_6",
+    "DelSULCDQTd_3",
+    "DelSULCDQTd_5"
+   ],
+   "source": "DelSULCDQTd",
+   "date": "2026-10-24",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-kardygan-palatso-vovna",
+   "dept": "women",
+   "cat": "sets",
+   "brand": null,
+   "name": "Вовняний костюм: кардиган і палацо",
+   "price": null,
+   "old": null,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": "Кардиган на ґудзиках і широкі брюки-палацо з натуральної вовни. Комплект, який замінює і светр, і костюм.",
+   "details": [
+    "100% натуральна вовна",
+    "Кардиган на ґудзиках",
+    "Брюки палацо"
+   ],
+   "colors": [
+    {
+     "name": "Сірий",
+     "hex": "#8d8e90",
+     "photos": [
+      "Deus9lstOh0_0",
+      "DfXhHzhtcw0_0"
+     ]
+    }
+   ],
+   "photos": [
+    "Deus9lstOh0_0",
+    "DfXhHzhtcw0_0"
+   ],
+   "source": "DfXhHzhtcw0",
+   "date": "2026-11-05",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-top-spidnytsia-vovna",
+   "dept": "women",
+   "cat": "sets",
+   "brand": null,
+   "name": "Вовняний костюм: топ і спідниця максі",
+   "price": null,
+   "old": null,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": "Топ з коротким рукавом і спідниця-олівець максі з натуральної вовни — витончений трикотажний комплект на осінь і зиму.",
+   "details": [
+    "100% натуральна вовна",
+    "Топ з коротким рукавом",
+    "Спідниця максі"
+   ],
+   "colors": [
+    {
+     "name": "Графіт",
+     "hex": "#5d5f62",
+     "photos": [
+      "DeusIWKN8oT_0",
+      "DfXgHiKNJa8_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DeusIWKN8oT_0",
+    "DfXgHiKNJa8_0"
+   ],
+   "source": "DfXgHiKNJa8",
+   "date": "2026-11-05",
+   "isNew": false
+  },
+  {
+   "slug": "dzhemper-vovna-shovk",
+   "dept": "women",
+   "cat": "knit",
+   "brand": null,
+   "name": "Джемпер з коротким рукавом, вовна і шовк",
+   "price": 2905,
+   "old": 4150,
+   "parts": [],
+   "sizes": [
+    "M",
+    "L"
+   ],
+   "lead": "Джемпер-американка з коротким рукавом і круглим вирізом. Вовна з шовком — мʼякий блиск і приємна до тіла фактура.",
+   "details": [
+    "Вовна + шовк",
+    "Короткий рукав",
+    "Знижка −30%"
+   ],
+   "colors": [
+    {
+     "name": "Молочний",
+     "hex": "#ece7de",
+     "photos": [
+      "DeWb__xjbEr_0",
+      "DeWb__xjbEr_1",
+      "DeWb__xjbEr_2",
+      "DeWb__xjbEr_3"
+     ]
+    }
+   ],
+   "photos": [
+    "DeWb__xjbEr_0",
+    "DeWb__xjbEr_1",
+    "DeWb__xjbEr_2",
+    "DeWb__xjbEr_3"
+   ],
+   "source": "DeWb__xjbEr",
+   "date": "2026-10-11",
+   "isNew": false
+  },
+  {
+   "slug": "sorochka-vyshyvanka",
+   "dept": "women",
+   "cat": "tops",
+   "brand": null,
+   "name": "Сорочка-вишиванка",
+   "price": 2450,
+   "old": 3500,
+   "parts": [],
+   "sizes": [
+    "L"
+   ],
+   "lead": "Сорочка-вишиванка молочного кольору з ажурною вишивкою на кокетці. Святкова і водночас легка для щоденного образу.",
+   "details": [
+    "Ажурна вишивка",
+    "Натуральна тканина",
+    "Знижка −30%"
+   ],
+   "colors": [
+    {
+     "name": "Молочний",
+     "hex": "#efe9df",
+     "photos": [
+      "De-B4N3DQmQ_2",
+      "De-B4N3DQmQ_0",
+      "De-B4N3DQmQ_4",
+      "De-B4N3DQmQ_1"
+     ]
+    }
+   ],
+   "photos": [
+    "De-B4N3DQmQ_2",
+    "De-B4N3DQmQ_0",
+    "De-B4N3DQmQ_4",
+    "De-B4N3DQmQ_1"
+   ],
+   "source": "De-B4N3DQmQ",
+   "date": "2026-10-26",
+   "isNew": false
+  },
+  {
+   "slug": "cherevyky-nursace",
+   "dept": "women",
+   "cat": "shoes",
+   "brand": "NURSACE",
+   "name": "Черевики з натуральної шкіри",
+   "price": 4200,
+   "old": 8400,
+   "parts": [],
+   "sizes": [
+    "37",
+    "38"
+   ],
+   "lead": "Черевики NURSACE на рифленій підошві: челсі з перфорацією-брогом і черевики на шнурівці з натуральної замші.",
+   "details": [
+    "Натуральна шкіра; натуральна замша",
+    "Рифлена підошва",
+    "Ціна зі знижкою −50%"
+   ],
+   "colors": [
+    {
+     "name": "Оливковий · челсі",
+     "hex": "#6f7366",
+     "photos": [
+      "DdLVSQ5jUX2_0",
+      "DdLVSQ5jUX2_1",
+      "DdLVSQ5jUX2_5",
+      "DdLVSQ5jUX2_2",
+      "DdLVSQ5jUX2_3"
+     ]
+    },
+    {
+     "name": "Сірий · замша",
+     "hex": "#a9a39b",
+     "photos": [
+      "DdLVSQ5jUX2_6",
+      "DdLVSQ5jUX2_7",
+      "DdLVSQ5jUX2_8",
+      "DdLVSQ5jUX2_9"
+     ]
+    }
+   ],
+   "photos": [
+    "DdLVSQ5jUX2_0",
+    "DdLVSQ5jUX2_1",
+    "DdLVSQ5jUX2_5",
+    "DdLVSQ5jUX2_2",
+    "DdLVSQ5jUX2_3",
+    "DdLVSQ5jUX2_6",
+    "DdLVSQ5jUX2_7",
+    "DdLVSQ5jUX2_8",
+    "DdLVSQ5jUX2_9"
+   ],
+   "source": "DdLVSQ5jUX2",
+   "date": "2026-09-12",
+   "isNew": false
+  },
+  {
+   "slug": "sorochka-z-vyshyvkoiu-bila",
+   "dept": "women",
+   "cat": "tops",
+   "brand": null,
+   "name": "Біла сорочка з вишивкою",
+   "price": 775,
+   "old": 1550,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M"
+   ],
+   "lead": "Біла сорочка прямого крою з дрібною вишивкою по полочках і рукавах. Легко поєднати з джинсами чи брюками.",
+   "details": [
+    "Прямий крій",
+    "Вишивка",
+    "Ціна зі знижкою −50%"
+   ],
+   "colors": [
+    {
+     "name": "Білий",
+     "hex": "#f3f2ee",
+     "photos": [
+      "DdWE91qDecS_0",
+      "DdWE91qDecS_3",
+      "DdWE91qDecS_2",
+      "DdWE91qDecS_1"
+     ]
+    }
+   ],
+   "photos": [
+    "DdWE91qDecS_0",
+    "DdWE91qDecS_3",
+    "DdWE91qDecS_2",
+    "DdWE91qDecS_1"
+   ],
+   "source": "DdWE91qDecS",
+   "date": "2026-09-16",
+   "isNew": false
+  },
+  {
+   "slug": "puhovyk-universalnyi",
+   "dept": "women",
+   "cat": "outer",
+   "brand": null,
+   "name": "Універсальний пуховик з капюшоном",
+   "price": null,
+   "old": null,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": "Обʼємний чорний пуховик з високим коміром і капюшоном — тепло на всю зиму і силует, що пасує до всього.",
+   "details": [
+    "Капюшон",
+    "Високий комір"
+   ],
+   "colors": [
+    {
+     "name": "Чорний",
+     "hex": "#151515",
+     "photos": [
+      "DfXepcpt683_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DfXepcpt683_0"
+   ],
+   "source": "DfXepcpt683",
+   "date": "2026-11-05",
+   "isNew": false
+  },
+  {
+   "slug": "puhovyk-climber",
+   "dept": "men",
+   "cat": "outer",
+   "brand": "CLIMBER B.C.",
+   "name": "Пуховик з капюшоном",
+   "price": 2500,
+   "old": 8250,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M"
+   ],
+   "lead": "Зимовий пуховик CLIMBER B.C. з натуральним наповнювачем, капюшоном і високим коміром. Обвал ціни: 2 500 ₴ замість 8 250 ₴. Розміри маломірні — можуть підійти й підлітку.",
+   "details": [
+    "Наповнювач: пух / перо",
+    "Капюшон",
+    "Розміри S, M — маломірять",
+    "Чотири кольори"
+   ],
+   "colors": [
+    {
+     "name": "Сіро-бежевий",
+     "hex": "#8a8178",
+     "photos": [
+      "DffUjGwjbKM_1",
+      "DffUjGwjbKM_0",
+      "DffUjGwjbKM_4",
+      "DffUjGwjbKM_3"
+     ]
+    },
+    {
+     "name": "Синій",
+     "hex": "#1c2436",
+     "photos": [
+      "DffU2qHjevH_4",
+      "DffU2qHjevH_0",
+      "DffU2qHjevH_3",
+      "DffU2qHjevH_5"
+     ]
+    },
+    {
+     "name": "Чорний",
+     "hex": "#141414",
+     "photos": [
+      "DffUJhsjToh_3",
+      "DffUJhsjToh_0",
+      "DffUJhsjToh_5",
+      "DffUJhsjToh_6"
+     ]
+    },
+    {
+     "name": "Сірий графіт",
+     "hex": "#45484f",
+     "photos": [
+      "DffTzs6DUuk_0",
+      "DffTzs6DUuk_4",
+      "DffTzs6DUuk_5",
+      "DffTzs6DUuk_6"
+     ]
+    }
+   ],
+   "photos": [
+    "DffUjGwjbKM_1",
+    "DffUjGwjbKM_0",
+    "DffUjGwjbKM_4",
+    "DffUjGwjbKM_3",
+    "DffU2qHjevH_4",
+    "DffU2qHjevH_0",
+    "DffU2qHjevH_3",
+    "DffU2qHjevH_5",
+    "DffUJhsjToh_3",
+    "DffUJhsjToh_0",
+    "DffUJhsjToh_5",
+    "DffUJhsjToh_6",
+    "DffTzs6DUuk_0",
+    "DffTzs6DUuk_4",
+    "DffTzs6DUuk_5",
+    "DffTzs6DUuk_6"
+   ],
+   "source": "Df6vkm-Db2g",
+   "date": "2026-11-24",
+   "isNew": true
+  },
+  {
+   "slug": "puhovyk-dvostoronnii-climber",
+   "dept": "men",
+   "cat": "outer",
+   "brand": "CLIMBER B.C.",
+   "name": "Двосторонній пуховик",
+   "price": 8250,
+   "old": null,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "lead": "Двосторонній пуховик CLIMBER B.C.: одна сторона — глибокий шоколад, друга — спокійний сіро-бежевий. Два образи в одній речі.",
+   "details": [
+    "Двосторонній",
+    "Комір-стійка",
+    "Розміри S–3XL",
+    "В наявності чорний і шоколадний"
+   ],
+   "colors": [
+    {
+     "name": "Шоколад",
+     "hex": "#3b2a22",
+     "photos": [
+      "Deyplo5jajj_1",
+      "Deyplo5jajj_2",
+      "Deyplo5jajj_3",
+      "Deyplo5jajj_5",
+      "Deyplo5jajj_6",
+      "Deyplo5jajj_8"
+     ]
+    },
+    {
+     "name": "Чорний",
+     "hex": "#141414",
+     "photos": []
+    }
+   ],
+   "photos": [
+    "Deyplo5jajj_1",
+    "Deyplo5jajj_2",
+    "Deyplo5jajj_3",
+    "Deyplo5jajj_5",
+    "Deyplo5jajj_6",
+    "Deyplo5jajj_8"
+   ],
+   "source": "Deyplo5jajj",
+   "date": "2026-10-22",
+   "isNew": false
+  },
+  {
+   "slug": "bomber-z-vovnoiu-climber",
+   "dept": "men",
+   "cat": "outer",
+   "brand": "CLIMBER B.C.",
+   "name": "Бомбер з вовною та пуховим жилетом",
+   "price": 10350,
+   "old": null,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": "Вовняний бомбер CLIMBER B.C. зі знімним підкладом-жилетом на натуральному пуху. Восени — легкий бомбер, взимку — тепла куртка.",
+   "details": [
+    "З вовною",
+    "Підклад — жилет, наповнювач пух / перо",
+    "Розміри S–XXL"
+   ],
+   "colors": [
+    {
+     "name": "Сірий",
+     "hex": "#4d4f52",
+     "photos": [
+      "DeywG5rt9ba_0",
+      "DewG0CMt5cw_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DeywG5rt9ba_0",
+    "DewG0CMt5cw_0"
+   ],
+   "source": "DeywG5rt9ba",
+   "date": "2026-10-22",
+   "isNew": false
+  },
+  {
+   "slug": "kurtka-zhaket-girchychna",
+   "dept": "men",
+   "cat": "outer",
+   "brand": null,
+   "name": "Легка куртка-жакет",
+   "price": 1000,
+   "old": 4400,
+   "parts": [],
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56"
+   ],
+   "lead": "Стьобана куртка-жакет з лацканами і накладними кишенями — як піджак, тільки тепліша. Осінь і весна. Оновлена ціна — 1 000 ₴.",
+   "details": [
+    "Стьобана",
+    "Крій піджака",
+    "Розміри 46–56",
+    "Також у чорному кольорі (56)"
+   ],
+   "colors": [
+    {
+     "name": "Гірчичний",
+     "hex": "#c4ad83",
+     "photos": [
+      "Df5V-AOoH2L_2",
+      "Df5V-AOoH2L_4",
+      "Df5V-AOoH2L_5",
+      "Df5V-AOoH2L_0",
+      "Df5V-AOoH2L_7",
+      "DeEbk1QDSeL_3"
+     ]
+    }
+   ],
+   "photos": [
+    "Df5V-AOoH2L_2",
+    "Df5V-AOoH2L_4",
+    "Df5V-AOoH2L_5",
+    "Df5V-AOoH2L_0",
+    "Df5V-AOoH2L_7",
+    "DeEbk1QDSeL_3"
+   ],
+   "source": "Df5V-AOoH2L",
+   "date": "2026-11-18",
+   "isNew": true
+  },
+  {
+   "slug": "kurtka-velvetova-climber",
+   "dept": "men",
+   "cat": "outer",
+   "brand": "CLIMBER B.C.",
+   "name": "Утеплена вельветова куртка",
+   "price": 2475,
+   "old": 4950,
+   "parts": [],
+   "sizes": [
+    "S"
+   ],
+   "lead": "Вельветова куртка CLIMBER B.C. з хутряним коміром і теплою підкладкою — класика workwear у мʼякому прочитанні.",
+   "details": [
+    "Вельвет",
+    "Утеплена",
+    "Хутряний комір",
+    "Ціна зі знижкою −50%"
+   ],
+   "colors": [
+    {
+     "name": "Темний шоколад",
+     "hex": "#3e3631",
+     "photos": [
+      "DffVMG9DUOw_4",
+      "DffVMG9DUOw_1",
+      "DffVMG9DUOw_3",
+      "DffVMG9DUOw_5",
+      "DffVMG9DUOw_2"
+     ]
+    }
+   ],
+   "photos": [
+    "DffVMG9DUOw_4",
+    "DffVMG9DUOw_1",
+    "DffVMG9DUOw_3",
+    "DffVMG9DUOw_5",
+    "DffVMG9DUOw_2"
+   ],
+   "source": "DfkipexNIw3",
+   "date": "2026-11-10",
+   "isNew": false
+  },
+  {
+   "slug": "kurtka-dzhynsova-climber",
+   "dept": "men",
+   "cat": "outer",
+   "brand": "CLIMBER B.C.",
+   "name": "Утеплена джинсова куртка",
+   "price": 2475,
+   "old": 4950,
+   "parts": [],
+   "sizes": [
+    "S"
+   ],
+   "lead": "Джинсова куртка CLIMBER B.C. на утепленні в темно-сірому графітовому відтінку. Тримає форму і гріє в холодні дні.",
+   "details": [
+    "Денім",
+    "Утеплена",
+    "Ціна зі знижкою −50%"
+   ],
+   "colors": [
+    {
+     "name": "Графіт",
+     "hex": "#2b2c30",
+     "photos": [
+      "DffVfoJjXgT_1",
+      "DffVfoJjXgT_3",
+      "DffVfoJjXgT_2",
+      "DffVfoJjXgT_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DffVfoJjXgT_1",
+    "DffVfoJjXgT_3",
+    "DffVfoJjXgT_2",
+    "DffVfoJjXgT_0"
+   ],
+   "source": "DfkiE4QtbSW",
+   "date": "2026-11-10",
+   "isNew": false
+  },
+  {
+   "slug": "svetr-climber",
+   "dept": "men",
+   "cat": "knit",
+   "brand": "CLIMBER B.C.",
+   "name": "Светр з круглим вирізом",
+   "price": 1275,
+   "old": 2550,
+   "parts": [],
+   "sizes": [],
+   "lead": "Тонкий светр CLIMBER B.C. з круглим вирізом — під джинси, чіноси і піджак. П'ять кольорів, ціна зі знижкою −50%.",
+   "details": [
+    "Облягаючий силует",
+    "Тонке вʼязання",
+    "Розмір підкажемо в Direct"
+   ],
+   "colors": [
+    {
+     "name": "Молочний",
+     "hex": "#ecebe6",
+     "photos": [
+      "DgGRuKHjR5T_0",
+      "DgGRuKHjR5T_2",
+      "DgGRuKHjR5T_3",
+      "DgGRuKHjR5T_1"
+     ]
+    },
+    {
+     "name": "Графіт",
+     "hex": "#3e4144",
+     "photos": [
+      "DgGQjwPjRVG_0",
+      "DgGQjwPjRVG_1",
+      "DgGQjwPjRVG_2",
+      "DgGQjwPjRVG_3"
+     ]
+    },
+    {
+     "name": "Синій",
+     "hex": "#1d2740",
+     "photos": []
+    },
+    {
+     "name": "Зелений",
+     "hex": "#3d4a3c",
+     "photos": []
+    },
+    {
+     "name": "Мокко",
+     "hex": "#6f5a4b",
+     "photos": []
+    }
+   ],
+   "photos": [
+    "DgGRuKHjR5T_0",
+    "DgGRuKHjR5T_2",
+    "DgGRuKHjR5T_3",
+    "DgGRuKHjR5T_1",
+    "DgGQjwPjRVG_0",
+    "DgGQjwPjRVG_1",
+    "DgGQjwPjRVG_2",
+    "DgGQjwPjRVG_3"
+   ],
+   "source": "DgGRuKHjR5T",
+   "date": "2026-11-23",
+   "isNew": true
+  },
+  {
+   "slug": "dzhynsy-climber",
+   "dept": "men",
+   "cat": "bottoms",
+   "brand": "CLIMBER B.C.",
+   "name": "Джинси прямого крою",
+   "price": 1375,
+   "old": 2750,
+   "parts": [],
+   "sizes": [],
+   "lead": "Джинси CLIMBER B.C. прямого вільного крою з легким ефектом потертості. Ціна зі знижкою −50%.",
+   "details": [
+    "Прямий крій",
+    "Розмір підкажемо в Direct"
+   ],
+   "colors": [
+    {
+     "name": "Сірий денім",
+     "hex": "#3b3d42",
+     "photos": [
+      "DgF-ngMjbgS_0",
+      "DgF-ngMjbgS_2",
+      "DgF-ngMjbgS_3",
+      "DgF-ngMjbgS_4",
+      "DgF-ngMjbgS_5"
+     ]
+    }
+   ],
+   "photos": [
+    "DgF-ngMjbgS_0",
+    "DgF-ngMjbgS_2",
+    "DgF-ngMjbgS_3",
+    "DgF-ngMjbgS_4",
+    "DgF-ngMjbgS_5"
+   ],
+   "source": "DgF-ngMjbgS",
+   "date": "2026-11-23",
+   "isNew": true
+  },
+  {
+   "slug": "chinosy-utepleni-climber",
+   "dept": "men",
+   "cat": "bottoms",
+   "brand": "CLIMBER B.C.",
+   "name": "Зимові чіноси",
+   "price": 1575,
+   "old": 3150,
+   "parts": [],
+   "sizes": [
+    "30",
+    "31"
+   ],
+   "lead": "Утеплені чіноси CLIMBER B.C. для зими — щільна тканина, класична посадка і акуратна стрілка.",
+   "details": [
+    "Зимові, утеплені",
+    "Розміри 30, 31",
+    "Ціна зі знижкою −50%"
+   ],
+   "colors": [
+    {
+     "name": "Темна олива",
+     "hex": "#4a4436",
+     "photos": [
+      "DgFWjE3DXrk_0",
+      "DgFWjE3DXrk_1",
+      "DgFWjE3DXrk_2"
+     ]
+    }
+   ],
+   "photos": [
+    "DgFWjE3DXrk_0",
+    "DgFWjE3DXrk_1",
+    "DgFWjE3DXrk_2"
+   ],
+   "source": "DgFWjE3DXrk",
+   "date": "2026-11-23",
+   "isNew": true
+  },
+  {
+   "slug": "kedy-climber",
+   "dept": "men",
+   "cat": "shoes",
+   "brand": "CLIMBER B.C.",
+   "name": "Кеди на гумовій підошві",
+   "price": 4360,
+   "old": 5450,
+   "parts": [],
+   "sizes": [
+    "40",
+    "41",
+    "42",
+    "44"
+   ],
+   "lead": "Низькі кеди CLIMBER B.C. із замшевими вставками на світлій гумовій підошві — до джинсів, чіносів і шортів.",
+   "details": [
+    "Беж: 41, 42",
+    "Шоколад: 40, 44",
+    "Знижка −20%"
+   ],
+   "colors": [
+    {
+     "name": "Шоколад",
+     "hex": "#3c2b24",
+     "photos": [
+      "Dc5NvPbDctP_0",
+      "Dc5NvPbDctP_3",
+      "Dc5NvPbDctP_1",
+      "Dc5NvPbDctP_4",
+      "Dc5NvPbDctP_5"
+     ]
+    },
+    {
+     "name": "Беж",
+     "hex": "#c6ae8d",
+     "photos": [
+      "Dc5NvPbDctP_7",
+      "Dc5NvPbDctP_8",
+      "Dc5NvPbDctP_10",
+      "Dc5NvPbDctP_9"
+     ]
+    }
+   ],
+   "photos": [
+    "Dc5NvPbDctP_0",
+    "Dc5NvPbDctP_3",
+    "Dc5NvPbDctP_1",
+    "Dc5NvPbDctP_4",
+    "Dc5NvPbDctP_5",
+    "Dc5NvPbDctP_7",
+    "Dc5NvPbDctP_8",
+    "Dc5NvPbDctP_10",
+    "Dc5NvPbDctP_9"
+   ],
+   "source": "Dc5NvPbDctP",
+   "date": "2026-09-05",
+   "isNew": false
+  },
+  {
+   "slug": "polo-u-smuzhku-climber",
+   "dept": "men",
+   "cat": "tops",
+   "brand": "CLIMBER B.C.",
+   "name": "Поло у смужку",
+   "price": 1275,
+   "old": 2550,
+   "parts": [],
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": "Трикотажне поло CLIMBER B.C. у тонку смужку з бавовни і модалу — легке, мʼяке і не мнеться.",
+   "details": [
+    "50% бавовна, 50% модал",
+    "Ціна зі знижкою −50%"
+   ],
+   "colors": [
+    {
+     "name": "Біло-сірий",
+     "hex": "#dcdde0",
+     "photos": [
+      "Dc5d7rmDaRT_0",
+      "Dc5d7rmDaRT_1",
+      "Dc5d7rmDaRT_3",
+      "Dc5d7rmDaRT_2"
+     ]
+    }
+   ],
+   "photos": [
+    "Dc5d7rmDaRT_0",
+    "Dc5d7rmDaRT_1",
+    "Dc5d7rmDaRT_3",
+    "Dc5d7rmDaRT_2"
+   ],
+   "source": "Dc5d7rmDaRT",
+   "date": "2026-09-05",
+   "isNew": false
+  },
+  {
+   "slug": "futbolka-bazova-climber",
+   "dept": "men",
+   "cat": "tops",
+   "brand": "CLIMBER B.C.",
+   "name": "Базова футболка",
+   "price": 1500,
+   "old": null,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "lead": "Базова футболка CLIMBER B.C. зі 100% мерсеризованої бавовни — гладка, з легким блиском і тримає форму після прання.",
+   "details": [
+    "100% мерсеризована бавовна",
+    "Розміри S–2XL"
+   ],
+   "colors": [
+    {
+     "name": "Шоколад",
+     "hex": "#3d2c25",
+     "photos": [
+      "DbGl3vriDzz_4",
+      "DbGl3vriDzz_3",
+      "DbGl3vriDzz_6",
+      "DbGl3vriDzz_5"
+     ]
+    },
+    {
+     "name": "Білий",
+     "hex": "#f4f4f2",
+     "photos": [
+      "DbGl3vriDzz_1",
+      "DbGl3vriDzz_0"
+     ]
+    },
+    {
+     "name": "Чорний",
+     "hex": "#151515",
+     "photos": [
+      "DbGl3vriDzz_10",
+      "DbGl3vriDzz_8",
+      "DbGl3vriDzz_9"
+     ]
+    },
+    {
+     "name": "Блакитний",
+     "hex": "#a9bcc4",
+     "photos": [
+      "DbGl3vriDzz_11",
+      "DbGl3vriDzz_12",
+      "DbGl3vriDzz_13"
+     ]
+    },
+    {
+     "name": "Бежевий",
+     "hex": "#a89784",
+     "photos": [
+      "DbGl3vriDzz_2"
+     ]
+    }
+   ],
+   "photos": [
+    "DbGl3vriDzz_4",
+    "DbGl3vriDzz_3",
+    "DbGl3vriDzz_6",
+    "DbGl3vriDzz_5",
+    "DbGl3vriDzz_1",
+    "DbGl3vriDzz_0",
+    "DbGl3vriDzz_10",
+    "DbGl3vriDzz_8",
+    "DbGl3vriDzz_9",
+    "DbGl3vriDzz_11",
+    "DbGl3vriDzz_12",
+    "DbGl3vriDzz_13",
+    "DbGl3vriDzz_2"
+   ],
+   "source": "DbGl3vriDzz",
+   "date": "2026-07-22",
+   "isNew": false
+  },
+  {
+   "slug": "polo-mersery-climber",
+   "dept": "men",
+   "cat": "tops",
+   "brand": "CLIMBER B.C.",
+   "name": "Поло з мерсеризованої бавовни",
+   "price": 2950,
+   "old": null,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": "Поло CLIMBER B.C. зі 100% мерсеризованої бавовни з контрастною смугою на грудях.",
+   "details": [
+    "100% мерсеризована бавовна",
+    "Розміри S–L"
+   ],
+   "colors": [
+    {
+     "name": "Темно-синій",
+     "hex": "#1b2440",
+     "photos": [
+      "DbGku6WCOFk_0",
+      "DbGku6WCOFk_1",
+      "DbGku6WCOFk_2",
+      "DbGku6WCOFk_3"
+     ]
+    }
+   ],
+   "photos": [
+    "DbGku6WCOFk_0",
+    "DbGku6WCOFk_1",
+    "DbGku6WCOFk_2",
+    "DbGku6WCOFk_3"
+   ],
+   "source": "DbGku6WCOFk",
+   "date": "2026-07-22",
+   "isNew": false
+  },
+  {
+   "slug": "parfum-climber",
+   "dept": "men",
+   "cat": "parfum",
+   "brand": "CLIMBER B.C.",
+   "name": "Парфуми Limited Edition, 100 мл",
+   "price": 1900,
+   "old": null,
+   "parts": [],
+   "sizes": [
+    "100 мл"
+   ],
+   "lead": "Чоловічі парфуми CLIMBER B.C. лімітованої серії у важкому флаконі — завершальний штрих образу.",
+   "details": [
+    "Об'єм 100 мл",
+    "Limited edition"
+   ],
+   "colors": [
+    {
+     "name": "Аромат M",
+     "hex": "#2f4a52",
+     "photos": [
+      "DbGsHmICJ2T_0",
+      "DbGsHmICJ2T_5"
+     ]
+    },
+    {
+     "name": "Аромат B",
+     "hex": "#1a1a1a",
+     "photos": [
+      "DbGsHmICJ2T_1",
+      "DbGsHmICJ2T_4"
+     ]
+    },
+    {
+     "name": "Аромат R",
+     "hex": "#8c8f6f",
+     "photos": [
+      "DbGsHmICJ2T_2",
+      "DbGsHmICJ2T_3"
+     ]
+    }
+   ],
+   "photos": [
+    "DbGsHmICJ2T_0",
+    "DbGsHmICJ2T_5",
+    "DbGsHmICJ2T_1",
+    "DbGsHmICJ2T_4",
+    "DbGsHmICJ2T_2",
+    "DbGsHmICJ2T_3"
+   ],
+   "source": "DbGsHmICJ2T",
+   "date": "2026-07-22",
+   "isNew": false
+  }
+ ]
+}
