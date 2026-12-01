@@ -19,6 +19,8 @@ open -a "Google Chrome" http://localhost:3052
 ```
 `node_modules` is a symlink to `~/Desktop/nudes/node_modules` (same package.json) — the user's disk is tight. Base code copied from ~/Desktop/brillea (onebyone layout); CSS rewritten from scratch (`globals.css`, one clean layer). In Playwright use `http://127.0.0.1:3052` (Chrome once hung on `localhost` hard loads).
 
+GitHub: plvn-code/sl-style (public, `~/.local/bin/gh`). Vercel: vladgogal account, project **sl-style** (framework set to nextjs and SSO protection off via the API — `vercel project add` creates it without either). Deploy: `vercel --global-config ~/.vercel-crm deploy --prod --yes`, then **re-point the alias**: `vercel --global-config ~/.vercel-crm alias set <deployment url> slstyle.vercel.app` → https://slstyle.vercel.app (sl-style.vercel.app belongs to someone else). CLI deploys only. Env: NEXT_PUBLIC_SITE_URL=https://slstyle.vercel.app; noindex until launch. Commit + push + deploy after each finished task.
+
 ## Design
 - onebyone.ua layout: black note bar (one rotating line, no marquee), header (nav left · logo centre · nav + icons right; transparent over the hero on `/`, solid white after scroll, hides on scroll down), full-screen hero: 3 slides (Жінкам / CLIMBER B.C. / Sale), a triptych on desktop, one frame on phones, swipe + progress dots. No big logo over the photos (it covered faces).
 - Font **Commissioner** (onebyone's TT Norms Pro twin). Headings uppercase 300 with wide tracking; logo = live text «СТИЛЬ», weight 200, tracking .34em (their avatar is the thin word on a black circle → favicon).

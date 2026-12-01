@@ -6,7 +6,7 @@
 - Home (hero triptych, departments, new in, CLIMBER B.C. editorial, sale, categories, statement, shop), catalogue with departments, categories, size/brand filters and sorting, product page, about the shop, info pages (how to order, delivery & payment, exchange, sizes, contacts), bag → order form → text for Direct (no bot yet), wishlist, 404, favicon + link preview.
 
 ## Next
-- GitHub / Vercel — see CLAUDE.md. noindex until the real domain.
+- Live: https://slstyle.vercel.app (Vercel project sl-style, vladgogal). GitHub: github.com/plvn-code/sl-style. noindex until the real domain.
 - Telegram bot for orders (optional): `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`.
 - Font: buy a TT Norms Pro web licence if the client wants the exact onebyone font.
 
